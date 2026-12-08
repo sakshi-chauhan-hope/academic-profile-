@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Sakshi Chauhan — Materials Scientist &amp; Assistant Professor</title>
+<meta name="description" content="Dr. Sakshi Chauhan — Assistant Professor of Materials Science, GBPUAT. Metal matrix composites, tribology, nanomechanics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Sora:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+    --navy:#0a2a4d;
+    --navy-2:#123b6b;
+    --blue:#1d5db8;
+    --gold:#b8933e;
+    --gold-light:#e4cd8e;
+    --paper:#ffffff;
+    --gray-50:#f6f8fa;
+    --gray-100:#edf1f5;
+    --gray-200:#dde4ea;
+    --ink:#12202e;
+    --ink-soft:#4b5c6b;
+    --ink-faint:#8394a2;
+    --line: rgba(18,32,46,0.10);
+    --radius:12px;
+    --display:'Playfair Display', serif;
+    --nav-font:'Sora', sans-serif;
+    --body:'Source Sans 3', sans-serif;
+    --mono:'IBM Plex Mono', monospace;
+    --shadow: 0 1px 2px rgba(10,42,77,0.04), 0 8px 24px rgba(10,42,77,0.06);
+    color-scheme: light;
+  }
+  html[data-theme="dark"]{
+    --navy:#0a1420;
+    --navy-2:#0e1d2e;
+    --blue:#4c8dde;
+    --gold:#d8b96b;
+    --gold-light:#8a713a;
+    --paper:#0b1622;
+    --gray-50:#0e1a28;
+    --gray-100:#122333;
+    --gray-200:#1a2c3d;
+    --ink:#e7eef4;
+    --ink-soft:#a9b8c6;
+    --ink-faint:#6d7f8e;
+    --line: rgba(231,238,244,0.10);
+    --shadow: 0 1px 2px rgba(0,0,0,0.2), 0 8px 30px rgba(0,0,0,0.35);
+    color-scheme: dark;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--paper); color:var(--ink);
+    font-family:var(--body); font-size:17px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+    transition:background .3s ease, color .3s ease;
+  }
+  ::selection{background:var(--gold-light); color:var(--navy);}
+  a{color:inherit;}
+  img{max-width:100%; display:block;}
+  button{font-family:inherit; cursor:pointer;}
+  .wrap{max-width:1160px; margin:0 auto; padding:0 32px;}
+  h1,h2,h3,h4{font-family:var(--display);}
+
+  /* ---------- progress bar ---------- */
+  .progress{position:fixed; top:0; left:0; height:3px; background:linear-gradient(90deg,var(--blue),var(--gold)); width:0%; z-index:100; transition:width .1s linear;}
+
+  /* ---------- Nav ---------- */
+  header.nav{
+    position:sticky; top:0; z-index:90;
+    background:color-mix(in srgb, var(--paper) 88%, transparent);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex; align-items:center; justify-content:space-between; height:68px;}
+  .nav-mark{font-family:var(--nav-font); font-weight:700; font-size:16px; letter-spacing:-.01em; display:flex; align-items:center; gap:9px;}
+  .nav-mark .crest{
+    width:28px; height:28px; border-radius:7px; background:linear-gradient(135deg,var(--navy),var(--blue));
+    display:flex; align-items:center; justify-content:center; color:var(--gold-light); font-size:12px; font-weight:800;
+  }
+  nav.links{display:flex; align-items:center; gap:26px; font-size:13.5px;}
+  nav.links a{text-decoration:none; color:var(--ink-soft); position:relative; padding:6px 0; font-weight:500; transition:color .2s ease;}
+  nav.links a:hover, nav.links a.active{color:var(--ink);}
+  nav.links a.active::after{content:""; position:absolute; left:0; right:0; bottom:-2px; height:2px; background:var(--gold);}
+  .theme-toggle{
+    width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:var(--gray-50);
+    display:flex; align-items:center; justify-content:center; color:var(--ink-soft); transition:all .2s ease;
+  }
+  .theme-toggle:hover{border-color:var(--gold); color:var(--gold);}
+  .theme-toggle svg{width:17px; height:17px;}
+  .icon-sun{display:none;}
+  html[data-theme="dark"] .icon-moon{display:none;}
+  html[data-theme="dark"] .icon-sun{display:block;}
+  .nav-cta{margin-left:6px;}
+  .btn{
+    font-family:var(--body); font-weight:600; font-size:13.5px; letter-spacing:.01em;
+    padding:10px 18px; border-radius:100px; text-decoration:none; display:inline-flex; align-items:center; gap:8px;
+    border:1px solid var(--line); transition:all .2s ease; background:transparent; color:var(--ink);
+  }
+  .btn:hover{border-color:var(--blue); color:var(--blue); transform:translateY(-1px);}
+  .btn.primary{background:var(--navy); border-color:var(--navy); color:#fff;}
+  .btn.primary:hover{background:var(--blue); border-color:var(--blue); color:#fff;}
+  .btn.gold{background:var(--gold); border-color:var(--gold); color:#231a06;}
+  .btn.gold:hover{background:var(--gold-light); border-color:var(--gold-light); color:#231a06;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative; overflow:hidden; padding:100px 0 90px; background:var(--gray-50);}
+  .hero::before{content:""; position:absolute; inset:0; background:radial-gradient(1100px 500px at 78% -10%, color-mix(in srgb, var(--blue) 14%, transparent), transparent 60%);}
+  .hero .wrap{position:relative; z-index:2;}
+  .lattice{position:absolute; inset:0; z-index:1; opacity:.55;}
+  .eyebrow{
+    font-family:var(--mono); font-size:12px; letter-spacing:.12em; text-transform:uppercase;
+    color:var(--gold); margin-bottom:20px; display:flex; align-items:center; gap:10px; position:relative; z-index:2;
+  }
+  .eyebrow .dash{width:22px; height:1px; background:var(--gold);}
+  .hero-grid{position:relative; z-index:2; display:grid; grid-template-columns:1fr; gap:26px; max-width:820px;}
+  h1.headline{
+    font-family:var(--display); font-weight:800; font-size:clamp(34px,4.6vw,54px);
+    line-height:1.08; letter-spacing:-.02em; color:var(--navy);
+  }
+  html[data-theme="dark"] h1.headline{color:var(--ink);}
+  .rotator{color:var(--blue); position:relative; display:inline-block;}
+  .subname{font-family:var(--display); font-weight:600; font-size:19px; color:var(--ink-soft); margin-top:2px;}
+  .hero-desc{color:var(--ink-soft); font-size:16.5px; max-width:60ch;}
+  .hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-top:6px;}
+  .hero-meta{
+    display:flex; flex-wrap:wrap; gap:22px; margin-top:8px; font-family:var(--mono); font-size:12.5px; color:var(--ink-faint);
+  }
+  .hero-meta span{display:flex; align-items:center; gap:7px;}
+  .hero-meta .dot{width:5px; height:5px; border-radius:50%; background:var(--gold);}
+
+  /* ---------- Stats ---------- */
+  .stats-band{background:var(--navy); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .stats-grid{display:grid; grid-template-columns:repeat(7,1fr); padding:34px 0;}
+  .stat{padding:0 18px; border-left:1px solid rgba(255,255,255,0.12);}
+  .stat:first-child{border-left:none; padding-left:0;}
+  .stat .num{font-family:var(--display); font-weight:800; font-size:28px; color:#fff; letter-spacing:-.01em;}
+  .stat .num .plus{color:var(--gold-light);}
+  .stat .lbl{font-family:var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:#9fb2c8; margin-top:5px;}
+
+  /* ---------- Section shell ---------- */
+  section{padding:96px 0;}
+  section.tint{background:var(--gray-50);}
+  .kicker{font-family:var(--mono); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--gold);}
+  h2.h{font-family:var(--display); font-weight:800; font-size:clamp(26px,3vw,36px); letter-spacing:-.01em; margin:8px 0 0 0; color:var(--navy);}
+  h2.h::after{content:""; display:block; width:52px; height:4px; border-radius:100px; background:var(--gold); margin-top:16px;}
+  html[data-theme="dark"] h2.h{color:var(--ink);}
+  .section-intro{max-width:64ch; color:var(--ink-soft); margin-top:14px; font-size:16px;}
+  .section-head{margin-bottom:46px;}
+
+  /* ---------- About ---------- */
+  .about-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:60px; align-items:start;}
+  .about-grid p{margin-bottom:16px; color:var(--ink-soft); font-size:16.5px;}
+  .about-grid p:last-child{margin-bottom:0;}
+  .philosophy-quote{background:var(--gray-50); border-left:3px solid var(--gold); border-radius:0 10px 10px 0; padding:18px 22px; margin-top:22px;}
+  .philosophy-quote .side-label{margin-bottom:8px;}
+  .philosophy-quote p{font-style:italic; color:var(--ink-soft); font-size:15px; margin:0 !important;}
+  .tag-list{display:flex; flex-wrap:wrap; gap:9px;}
+  .tag{font-family:var(--mono); font-size:12px; padding:7px 13px; border:1px solid var(--line); border-radius:100px; color:var(--ink-soft); background:var(--paper);}
+  .side-label{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:14px;}
+
+  /* ---------- Timeline ---------- */
+  .timeline{position:relative; padding-left:30px;}
+  .timeline::before{content:""; position:absolute; left:4px; top:6px; bottom:6px; width:2px; background:linear-gradient(var(--gold),var(--blue));}
+  .t-item{position:relative; padding-bottom:32px;}
+  .t-item:last-child{padding-bottom:0;}
+  .t-item::before{content:""; position:absolute; left:-30px; top:4px; width:10px; height:10px; border-radius:50%; background:var(--paper); border:2.5px solid var(--gold);}
+  .t-item.minor::before{width:7px; height:7px; left:-28.5px; top:5.5px; border:2px solid var(--blue);}
+  .t-year{font-family:var(--mono); font-size:12.5px; color:var(--blue); letter-spacing:.03em;}
+  .t-title{font-family:var(--display); font-weight:700; font-size:17px; margin-top:3px; color:var(--ink);}
+  .t-sub{color:var(--ink-soft); font-size:14.5px; margin-top:2px;}
+
+  /* ---------- Research cards ---------- */
+  .research-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px;}
+  .r-card{background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); padding:28px; box-shadow:var(--shadow); transition:transform .2s ease, box-shadow .2s ease; text-decoration:none; color:inherit; display:block; position:relative;}
+  .r-card:hover{transform:translateY(-3px); box-shadow:0 12px 32px rgba(10,42,77,0.12);}
+  .r-card::after{content:"Learn more →"; position:absolute; right:28px; bottom:24px; font-family:var(--mono); font-size:11.5px; color:var(--blue); opacity:0; transition:opacity .2s ease;}
+  .r-card:hover::after{opacity:1;}
+  .r-card .r-mark{
+    width:42px; height:42px; border-radius:10px; background:linear-gradient(135deg,var(--navy),var(--blue));
+    display:flex; align-items:center; justify-content:center; color:var(--gold-light); font-family:var(--display); font-weight:700; font-size:14px; margin-bottom:18px;
+  }
+  .r-card h3{font-size:17px; font-weight:700; color:var(--ink); margin-bottom:10px;}
+  .r-card ul{list-style:none; color:var(--ink-soft); font-size:14.5px;}
+  .r-card li{position:relative; padding-left:16px; margin-bottom:7px;}
+  .r-card li::before{content:""; position:absolute; left:0; top:9px; width:5px; height:1.5px; background:var(--gold);}
+
+  /* ---------- Experience ---------- */
+  .exp-card{border:1px solid var(--line); border-radius:var(--radius); padding:34px; background:var(--paper); box-shadow:var(--shadow);}
+  .exp-top{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:8px; margin-bottom:6px;}
+  .exp-role{font-family:var(--display); font-weight:700; font-size:21px; color:var(--ink);}
+  .exp-date{font-family:var(--mono); font-size:12.5px; color:var(--ink-faint);}
+  .exp-org{color:var(--blue); font-weight:600; font-size:15.5px; margin-bottom:20px;}
+  .exp-list{list-style:none;}
+  .exp-list li{position:relative; padding-left:20px; margin-bottom:13px; color:var(--ink-soft); font-size:15.5px;}
+  .exp-list li:last-child{margin-bottom:0;}
+  .exp-list li::before{content:""; position:absolute; left:0; top:9px; width:6px; height:1px; background:var(--gold);}
+
+  /* ---------- Expertise grid ---------- */
+  .grid4{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;}
+  .grid4-cell{background:var(--paper); padding:26px 22px;}
+  .grid4-cell h3{font-family:var(--mono); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--blue); margin-bottom:14px;}
+  .grid4-cell ul{list-style:none;}
+  .grid4-cell li{font-size:14.5px; color:var(--ink-soft); padding:6px 0; border-top:1px dashed var(--line);}
+  .grid4-cell li:first-child{border-top:none; padding-top:0;}
+
+  /* ---------- Students ---------- */
+  .student-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:18px;}
+  .student-card{border:1px solid var(--line); border-radius:var(--radius); padding:24px; background:var(--paper); box-shadow:var(--shadow);}
+  .student-top{display:flex; justify-content:space-between; align-items:flex-start; gap:10px; margin-bottom:10px;}
+  .student-name{font-family:var(--display); font-weight:700; font-size:17px; color:var(--ink);}
+  .student-meta{font-family:var(--mono); font-size:11px; color:var(--ink-faint); margin-top:3px;}
+  .student-thesis{font-size:14.5px; color:var(--ink-soft); font-style:italic; margin-bottom:10px;}
+  .student-now{font-size:13.5px; color:var(--ink-soft);}
+  .student-now b{color:var(--blue); font-weight:600; font-style:normal;}
+  .badge{font-family:var(--mono); font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:var(--blue); background:color-mix(in srgb, var(--blue) 12%, transparent); border:1px solid color-mix(in srgb, var(--blue) 30%, transparent); padding:4px 10px; border-radius:100px;}
+
+  /* ---------- Research area cards (image-style) ---------- */
+  .area-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:26px;}
+  .area-card{display:flex; flex-direction:column; border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--paper); box-shadow:var(--shadow); text-decoration:none; color:inherit; transition:transform .25s ease, box-shadow .25s ease;}
+  .area-card:hover{transform:translateY(-4px); box-shadow:0 16px 36px rgba(10,42,77,0.16);}
+  .area-media{height:168px; position:relative; display:flex; align-items:flex-end; padding:20px; overflow:hidden; background:linear-gradient(135deg, var(--navy), var(--blue) 60%, var(--gold) 145%);}
+  .area-media .watermark{position:absolute; right:-8px; bottom:-34px; font-size:104px; font-weight:800; color:rgba(255,255,255,0.14); font-family:var(--display); line-height:1; letter-spacing:-.02em;}
+  .area-media h3{position:relative; z-index:2; color:#fff; font-family:var(--display); font-weight:700; font-size:19px; line-height:1.25; text-shadow:0 2px 10px rgba(0,0,0,0.28); margin:0;}
+  .area-body{padding:20px 22px 22px; display:flex; flex-direction:column; flex:1;}
+  .area-tags{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px;}
+  .area-tag{font-family:var(--mono); font-size:10.5px; padding:4px 10px; border-radius:100px; background:var(--gray-100); color:var(--ink-soft);}
+  .area-desc{font-size:14.5px; color:var(--ink-soft); margin-bottom:16px; flex:1; line-height:1.55;}
+  .area-link{font-family:var(--body); font-weight:600; font-size:13.5px; color:var(--blue); display:inline-flex; align-items:center; gap:6px;}
+  .area-link .arrow{transition:transform .2s ease; display:inline-block;}
+  .area-card:hover .area-link .arrow{transform:translateX(4px);}
+
+  /* ---------- Research Projects ---------- */
+  .project-grid{display:grid; grid-template-columns:repeat(2,1fr); gap:22px;}
+  .project-card{border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--paper); box-shadow:var(--shadow);}
+  .project-head{padding:22px 24px 16px; border-bottom:1px solid var(--line); background:var(--gray-50);}
+  .project-title{font-family:var(--display); font-weight:700; font-size:16.5px; color:var(--ink); line-height:1.35;}
+  .project-meta{display:flex; gap:18px; padding:14px 24px; font-family:var(--mono); font-size:12px; color:var(--ink-soft); border-bottom:1px solid var(--line); flex-wrap:wrap;}
+  .project-meta span{display:flex; align-items:center; gap:6px;}
+  .project-desc{padding:16px 24px 4px; font-size:14px; color:var(--ink-soft); line-height:1.6;}
+  .project-details{padding:0 24px 6px;}
+  .project-details summary{cursor:pointer; font-family:var(--body); font-weight:600; font-size:13.5px; color:var(--blue); padding:14px 0; list-style:none; display:flex; align-items:center; justify-content:space-between;}
+  .project-details summary::-webkit-details-marker{display:none;}
+  .project-details summary::after{content:"⌄"; transition:transform .2s ease; font-size:15px;}
+  .project-details[open] summary::after{transform:rotate(180deg);}
+  .project-details .pd-body{padding-bottom:18px; font-size:13.5px; color:var(--ink-soft); line-height:1.65;}
+  .project-details .pd-body strong{color:var(--ink); font-weight:600;}
+
+  /* ---------- Research Group (stats + tabs) ---------- */
+  .rg-stats{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:46px;}
+  .rg-stat{border:1px solid var(--line); border-radius:12px; background:var(--paper); padding:24px; text-align:center; box-shadow:var(--shadow);}
+  .rg-stat .icon{width:44px; height:44px; border-radius:50%; background:var(--gray-100); display:flex; align-items:center; justify-content:center; margin:0 auto 12px; color:var(--blue); font-size:18px;}
+  .rg-stat .num{font-family:var(--display); font-weight:800; font-size:28px; color:var(--ink);}
+  .rg-stat .lbl{font-size:12.5px; color:var(--ink-soft); margin-top:4px;}
+  .rg-tabs{display:flex; justify-content:center; margin-bottom:34px;}
+  .rg-tablist{display:inline-flex; gap:4px; background:var(--gray-100); padding:5px; border-radius:100px; border:1px solid var(--line); flex-wrap:wrap; justify-content:center;}
+  .rg-tab{font-family:var(--body); font-weight:600; font-size:13px; padding:9px 18px; border-radius:100px; border:none; background:transparent; color:var(--ink-soft); transition:all .2s ease;}
+  .rg-tab.active{background:var(--navy); color:#fff;}
+  .rg-panel{display:none;}
+  .rg-panel.active{display:block;}
+  .rg-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px;}
+  .rg-card{border:1px solid var(--line); border-radius:14px; overflow:hidden; background:var(--paper); box-shadow:var(--shadow);}
+  .rg-card-top{padding:26px 20px 20px; text-align:center; border-bottom:1px solid var(--line); background:var(--gray-50); position:relative;}
+  .rg-card-badge{position:absolute; top:12px; right:12px; font-family:var(--mono); font-size:10px; background:var(--paper); border:1px solid var(--line); padding:4px 10px; border-radius:100px; color:var(--ink-soft);}
+  .rg-avatar{width:68px; height:68px; border-radius:50%; background:linear-gradient(135deg,var(--navy),var(--blue)); color:#fff; display:flex; align-items:center; justify-content:center; margin:0 auto 12px; font-family:var(--display); font-weight:700; font-size:20px;}
+  .rg-name{font-family:var(--display); font-weight:700; font-size:16.5px; color:var(--ink);}
+  .rg-position{font-size:12.5px; color:var(--blue); font-weight:600; margin-top:4px;}
+  .rg-card-body{padding:18px 20px 20px;}
+  .rg-topic-label{font-family:var(--mono); font-size:10.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--ink-faint); margin-bottom:6px;}
+  .rg-topic{font-size:14px; color:var(--ink-soft); font-style:italic; line-height:1.5;}
+  .rg-empty{padding:56px 20px; text-align:center; color:var(--ink-faint); font-style:italic; border:1px dashed var(--line); border-radius:14px;}
+
+  /* ---------- Publications ---------- */
+  .pub-toolbar{display:flex; gap:12px; flex-wrap:wrap; margin-bottom:8px;}
+  .pub-search{
+    flex:1; min-width:220px; font-family:var(--body); font-size:14.5px; padding:12px 16px;
+    border:1px solid var(--line); border-radius:100px; background:var(--paper); color:var(--ink); outline:none;
+  }
+  .pub-search:focus{border-color:var(--blue);}
+  .pub-count{font-family:var(--mono); font-size:12px; color:var(--ink-faint); align-self:center; white-space:nowrap;}
+  .pub-list{border-top:1px solid var(--line);}
+  .pub{display:grid; grid-template-columns:44px 1fr auto; gap:22px; align-items:start; padding:26px 0; border-bottom:1px solid var(--line);}
+  .pub-idx{font-family:var(--mono); font-size:14px; color:var(--ink-faint); padding-top:2px;}
+  .pub-text{font-size:15.5px; color:var(--ink-soft);}
+  .pub-text .authors{color:var(--ink); font-weight:600;}
+  .pub-text .venue{font-style:italic; color:var(--ink-soft);}
+  .pub-if{font-family:var(--mono); font-size:11px; color:var(--blue); border:1px solid color-mix(in srgb, var(--blue) 35%, transparent); border-radius:100px; padding:6px 12px; white-space:nowrap; height:fit-content;}
+  .scholar-note{margin-top:22px; font-family:var(--mono); font-size:12.5px; color:var(--ink-soft);}
+  .scholar-note a{color:var(--blue); text-decoration:none; border-bottom:1px solid color-mix(in srgb, var(--blue) 35%, transparent);}
+
+  /* ---------- Patents + Awards ---------- */
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:64px;}
+  .simple-list{list-style:none;}
+  .simple-list li{padding:18px 0; border-top:1px solid var(--line); display:flex; gap:16px; align-items:baseline;}
+  .simple-list li:last-child{border-bottom:1px solid var(--line);}
+  .simple-list .yr{font-family:var(--mono); font-size:12.5px; color:var(--blue); flex:0 0 46px;}
+  .simple-list .body-txt{font-size:15px; color:var(--ink-soft);}
+  .simple-list .body-txt strong{font-family:var(--display); font-weight:700; font-size:15.5px; display:block; margin-bottom:3px; color:var(--ink);}
+  .status-chip{font-family:var(--mono); font-size:10px; letter-spacing:.05em; text-transform:uppercase; color:#3f8a52; background:rgba(63,138,82,0.1); border:1px solid rgba(63,138,82,0.28); padding:3px 9px; border-radius:100px; margin-left:8px; vertical-align:middle;}
+
+  /* ---------- Memberships ---------- */
+  .member-grid{display:grid; grid-template-columns:repeat(auto-fit, minmax(150px,1fr)); gap:16px;}
+  .member-card{border:1px solid var(--line); border-radius:var(--radius); padding:22px; background:var(--paper); text-align:center; box-shadow:var(--shadow);}
+  .member-card img{height:52px; width:auto; max-width:100%; margin:0 auto 16px; object-fit:contain; background:#fff; border-radius:6px; padding:6px;}
+  .member-card .member-mark{height:52px; display:flex; align-items:center; justify-content:center; margin:0 auto 16px; font-family:var(--display); font-weight:700; font-size:15px; color:var(--blue); border:1px dashed var(--line); border-radius:6px;}
+  .member-name{font-family:var(--display); font-weight:600; font-size:14.5px; line-height:1.35; margin-bottom:6px; color:var(--ink);}
+  .member-id{font-family:var(--mono); font-size:11px; color:var(--ink-faint);}
+
+  /* ---------- Awards layout ---------- */
+  .awards-layout{display:grid; grid-template-columns:1.5fr 1fr; gap:48px; align-items:start;}
+  .award-photo{border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; background:var(--paper); box-shadow:var(--shadow);}
+  .award-photo img{width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; display:block; background:var(--gray-100);}
+  .award-photo figcaption{font-family:var(--mono); font-size:11px; color:var(--ink-soft); padding:14px 16px;}
+
+  /* ---------- Education ---------- */
+  .edu-item{display:grid; grid-template-columns:110px 1fr; gap:24px; padding:22px 0; border-top:1px solid var(--line);}
+  .edu-item:last-child{border-bottom:1px solid var(--line);}
+  .edu-year{font-family:var(--mono); font-size:13px; color:var(--ink-faint);}
+  .edu-degree{font-family:var(--display); font-weight:700; font-size:17px; color:var(--ink);}
+  .edu-inst{color:var(--ink-soft); font-size:14.5px; margin-top:2px;}
+  .edu-note{color:var(--blue); font-size:13px; margin-top:6px; font-family:var(--mono);}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--navy); color:#fff; padding:80px 0 40px;}
+  .footer-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:48px; padding-bottom:50px; border-bottom:1px solid rgba(255,255,255,0.12);}
+  footer h4{font-family:var(--display); font-size:22px; font-weight:800; margin-bottom:14px;}
+  footer p{color:#a9bccd; font-size:15px; max-width:38ch;}
+  footer .flabel{font-family:var(--mono); font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:#7d93a8; margin-bottom:16px;}
+  footer ul{list-style:none;}
+  footer li{margin-bottom:11px;}
+  footer a{text-decoration:none; color:#d7e0e8; font-size:14.5px; transition:color .2s ease;}
+  footer a:hover{color:var(--gold-light);}
+  .foot-bottom{display:flex; justify-content:space-between; align-items:center; padding-top:26px; font-family:var(--mono); font-size:11.5px; color:#7d93a8; flex-wrap:wrap; gap:10px;}
+
+  /* ---------- Back to top ---------- */
+  .to-top{
+    position:fixed; right:24px; bottom:24px; z-index:80; width:46px; height:46px; border-radius:50%;
+    background:var(--navy); color:#fff; border:none; display:flex; align-items:center; justify-content:center;
+    box-shadow:0 8px 24px rgba(10,42,77,0.3); opacity:0; pointer-events:none; transform:translateY(10px);
+    transition:all .25s ease;
+  }
+  .to-top.show{opacity:1; pointer-events:auto; transform:translateY(0);}
+  .to-top:hover{background:var(--blue);}
+
+  @media (max-width: 980px){
+    .research-grid{grid-template-columns:1fr 1fr;}
+    .stats-grid{grid-template-columns:repeat(3,1fr); row-gap:20px;}
+    .stat{border-left:none !important; padding-left:0 !important;}
+    .rg-stats{grid-template-columns:repeat(2,1fr);}
+  }
+  @media (max-width: 880px){
+    nav.links{display:none;}
+    .about-grid{grid-template-columns:1fr; gap:40px;}
+    .grid4{grid-template-columns:1fr 1fr;}
+    .student-grid{grid-template-columns:1fr;}
+    .member-grid{grid-template-columns:1fr 1fr;}
+    .awards-layout{grid-template-columns:1fr;}
+    .two-col{grid-template-columns:1fr; gap:0;}
+    .project-grid{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr; gap:36px;}
+    .pub{grid-template-columns:30px 1fr;}
+    .pub-if{grid-column:2;}
+  }
+  @media (max-width: 560px){
+    .research-grid{grid-template-columns:1fr;}
+    .grid4{grid-template-columns:1fr;}
+    .member-grid{grid-template-columns:1fr;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);}
+    .wrap{padding:0 20px;}
+    .edu-item{grid-template-columns:1fr;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important;}
+  }
+
+/* ---------- Sub-page hero (Research topic / Publications archive) ---------- */
+.subhero{background:var(--gray-50); padding:64px 0 46px; border-bottom:1px solid var(--line);}
+.breadcrumb{font-family:var(--mono); font-size:12.5px; color:var(--ink-faint); text-decoration:none; display:inline-flex; align-items:center; gap:6px; margin-bottom:20px;}
+.breadcrumb:hover{color:var(--blue);}
+.subhero h1{font-family:var(--display); font-weight:800; font-size:clamp(28px,4vw,44px); color:var(--navy); letter-spacing:-.02em;}
+.subhero h1::after{content:""; display:block; width:52px; height:4px; border-radius:100px; background:var(--gold); margin-top:16px;}
+html[data-theme="dark"] .subhero h1{color:var(--ink);}
+.subhero .tagline{color:var(--ink-soft); font-size:16.5px; max-width:62ch; margin-top:14px;}
+.topic-nav-strip{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px;}
+.topic-pill{font-family:var(--mono); font-size:11.5px; padding:8px 14px; border-radius:100px; border:1px solid var(--line); text-decoration:none; color:var(--ink-soft); transition:all .2s ease;}
+.topic-pill.current{background:var(--navy); border-color:var(--navy); color:#fff;}
+.topic-pill:hover:not(.current){border-color:var(--blue); color:var(--blue);}
+
+/* ---------- Topic article body ---------- */
+.topic-article{max-width:820px;}
+.topic-article p{color:var(--ink-soft); font-size:16.5px; margin-bottom:18px; line-height:1.75;}
+.topic-article p:last-child{margin-bottom:0;}
+
+.focus-grid{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:6px;}
+.focus-item{border:1px solid var(--line); border-radius:10px; padding:16px 18px; background:var(--paper); font-size:14.5px; color:var(--ink-soft); display:flex; gap:10px; align-items:flex-start;}
+.focus-item .fi-dot{width:6px; height:6px; border-radius:50%; background:var(--gold); margin-top:8px; flex:0 0 auto;}
+
+.related-pub{display:block; text-decoration:none; border:1px solid var(--line); border-radius:10px; padding:18px 20px; margin-bottom:12px; background:var(--paper); transition:border-color .2s ease;}
+.related-pub:hover{border-color:var(--blue);}
+.related-pub .rp-title{color:var(--ink); font-size:14.5px; font-weight:600; margin-bottom:4px;}
+.related-pub .rp-meta{font-family:var(--mono); font-size:11.5px; color:var(--ink-faint);}
+
+.empty-note{border:1px dashed var(--line); border-radius:10px; padding:20px; color:var(--ink-faint); font-size:14.5px; font-style:italic;}
+
+/* ---------- Publications archive filters ---------- */
+.filter-bar{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:8px;}
+.select{font-family:var(--body); font-size:14px; padding:11px 14px; border-radius:100px; border:1px solid var(--line); background:var(--paper); color:var(--ink); outline:none;}
+.select:focus{border-color:var(--blue);}
+
+@media (max-width: 880px){
+  .focus-grid{grid-template-columns:1fr;}
+}
+
+</style>
+</head>
+<body>
+
+<div class="progress" id="progressBar"></div>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <div class="nav-mark"><span class="crest">SC</span>Dr. Sakshi Chauhan</div>
+    <nav class="links" id="navLinks">
+      <a href="#about" data-sec="about">About</a>
+      <a href="#research" data-sec="research">Research</a>
+      <a href="#experience" data-sec="experience">Experience</a>
+      <a href="#publications" data-sec="publications">Publications</a>
+      <a href="#research-group" data-sec="research-group">Research Group</a>
+      <a href="#awards" data-sec="awards">Awards</a>
+      <a href="#contact" data-sec="contact">Contact</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="btn primary nav-cta" href="mailto:sakshichauhan9may@gmail.com">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <svg class="lattice" id="lattice" xmlns="http://www.w3.org/2000/svg"></svg>
+  <div class="wrap">
+    <div class="eyebrow"><span class="dash"></span>Department of Mechanical Engineering · GBPUAT</div>
+    <div class="hero-grid">
+      <div>
+        <h1 class="headline">Engineering lighter, tougher materials — one <span class="rotator" id="rotator">interface</span> at a time.</h1>
+        <div class="subname">Dr. Sakshi Chauhan — Assistant Professor &amp; Materials Scientist</div>
+      </div>
+      <p class="hero-desc">Established investigator with 10+ years specializing in advanced metal matrix composites, interface engineering, and multiscale characterization — bridging traditional metallurgy with AI-driven materials design for aerospace, automotive, and biomedical applications.</p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#research">View Research</a>
+        <a class="btn" href="#publications">Publications</a>
+        <a class="btn gold" href="mailto:sakshichauhan9may@gmail.com">Contact Me</a>
+      </div>
+      <div class="hero-meta">
+        <span><span class="dot"></span>College of Technology, GBPUAT, Pantnagar-263145, Uttarakhand</span>
+        <span><span class="dot"></span>ORCID 0000-0003-2155-8751</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats-band">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat"><div class="num" data-count="22" data-suffix="+">0</div><div class="lbl">Publications</div></div>
+      <div class="stat"><div class="num" data-count="1030" data-suffix="+">0</div><div class="lbl">Citations</div></div>
+      <div class="stat"><div class="num" data-count="15" data-suffix="">0</div><div class="lbl">H-Index</div></div>
+      <div class="stat"><div class="num" data-count="11" data-suffix="">0</div><div class="lbl">Students Guided</div></div>
+      <div class="stat"><div class="num" data-count="2" data-suffix="">0</div><div class="lbl">Patents</div></div>
+      <div class="stat"><div class="num" data-count="4" data-suffix="">0</div><div class="lbl">Awards</div></div>
+      <div class="stat"><div class="num" data-count="10" data-suffix="+">0</div><div class="lbl">Years Experience</div></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Profile</div>
+      <h2 class="h">About Dr. Chauhan</h2>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>Dr. Sakshi Chauhan is an Assistant Professor in the Department of Mechanical Engineering at G. B. Pant University of Agriculture &amp; Technology (GBPUAT), Pantnagar, where she has been serving since 2016. She is the Lab In-Charge of the Materials Science Laboratory and serves as Faculty Secretary of the Mechanical Engineering Department.</p>
+        <p>She completed her Ph.D. with Distinction from the Indian Institute of Technology (IIT) Delhi in 2019, specializing in Applied Mechanics. Her doctoral research on the biomechanical investigation of extracorporeal irradiation therapy in bone cancer earned the GYTI Award at Rashtrapati Bhavan (2015) and a DST-SERB International Travel Grant to present at IUMRS-ICA, Taipei (2017). She holds an M.Tech in Design &amp; Production Engineering and a B.Tech in Mechanical Engineering, both from GBPUAT.</p>
+        <p>Her research spans bone biomechanics, nanomechanical testing, metal matrix composites, and biodegradable PVA-based materials. She has over 1,030 citations (h-index 15), 22+ SCI publications, 2 patents, and 12 book chapters. Recognised as a BRICS Young Scientist from India (2020), she has guided 2 Ph.D. and 9 M.Tech students, and serves as Organizing Secretary of the IMPACT-2026 International Conference.</p>
+        <div class="philosophy-quote">
+          <div class="side-label">Research philosophy</div>
+          <p>"Citations alone do not necessarily mean a piece of research is good — but they do indicate that the work has been found useful, relevant, and thought-provoking by the research community. In that sense, they reflect the utility and thoughtfulness behind the work."</p>
+        </div>
+      </div>
+      <div>
+        <div class="side-label">Research interests</div>
+        <div class="tag-list">
+          <span class="tag">Metal Matrix Composites</span>
+          <span class="tag">Bone Biomechanics</span>
+          <span class="tag">Nanomechanical Testing</span>
+          <span class="tag">Materials Characterization</span>
+          <span class="tag">Tribology</span>
+          <span class="tag">Additive Manufacturing</span>
+          <span class="tag">Machine Learning in Materials</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Academic journey</div>
+      <h2 class="h">Career timeline</h2>
+      <p class="section-intro">From an undergraduate mechanical engineer to a materials scientist directing composite research.</p>
+    </div>
+    <div class="timeline">
+      <div class="t-item minor"><div class="t-year">2007 – 2011</div><div class="t-title">B.Tech., Mechanical Engineering</div><div class="t-sub">GBPEC Pauri</div></div>
+      <div class="t-item minor"><div class="t-year">2011 – 2013</div><div class="t-title">M.Tech., Design &amp; Production Engineering</div><div class="t-sub">GBPUAT, Pantnagar</div></div>
+      <div class="t-item"><div class="t-year">2013 – 2019</div><div class="t-title">Ph.D., Materials Science &amp; Mechanics</div><div class="t-sub">Indian Institute of Technology (IIT) Delhi · Distinction in Doctoral Research</div></div>
+      <div class="t-item minor"><div class="t-year">2015</div><div class="t-title">GYTI Award</div><div class="t-sub">Rashtrapati Bhavan, for technological innovation</div></div>
+      <div class="t-item"><div class="t-year">2016 – Present</div><div class="t-title">Assistant Professor</div><div class="t-sub">G.B. Pant University of Agriculture &amp; Technology (GBPUAT)</div></div>
+      <div class="t-item minor"><div class="t-year">2017</div><div class="t-title">DST-SERB International Travel Grant</div><div class="t-sub">Presented research at IUMRS-ICA, Taipei</div></div>
+      <div class="t-item minor"><div class="t-year">2020</div><div class="t-title">BRICS Young Scientist</div><div class="t-sub">Selected to represent India at the international summit</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="research">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Focus areas</div>
+      <h2 class="h">Research</h2>
+      <p class="section-intro">Five connected threads — from metal matrix composites to the mechanics of bone — united by an interest in how interfaces determine material performance. Select a theme for a closer look.</p>
+    </div>
+    <div class="area-grid">
+      <a class="area-card" href="research-mmc.html">
+        <div class="area-media"><span class="watermark">MMC</span><h3>Metal Matrix Composites</h3></div>
+        <div class="area-body">
+          <div class="area-tags"><span class="area-tag">AA2024–B₄C</span><span class="area-tag">Interface Engineering</span><span class="area-tag">Self-Lubrication</span></div>
+          <p class="area-desc">Engineering the interface between ceramic reinforcement and aluminium matrix for lighter, tougher structural materials.</p>
+          <span class="area-link">Explore <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="area-card" href="research-bio.html">
+        <div class="area-media"><span class="watermark">BIO</span><h3>Bone Biomechanics</h3></div>
+        <div class="area-body">
+          <div class="area-tags"><span class="area-tag">Bone Mechanics</span><span class="area-tag">Biomechanics</span><span class="area-tag">Fracture</span></div>
+          <p class="area-desc">Investigation of the mechanical behavior of bone tissue under various loading conditions — bone strength, hardness, modulus, and fracture toughness.</p>
+          <span class="area-link">Explore <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="area-card" href="research-nmt.html">
+        <div class="area-media"><span class="watermark">NMT</span><h3>Nanomechanical Testing</h3></div>
+        <div class="area-body">
+          <div class="area-tags"><span class="area-tag">Nanoindentation</span><span class="area-tag">AFM</span><span class="area-tag">Hardness</span></div>
+          <p class="area-desc">Evaluation of mechanical properties at the nanoscale — hardness, modulus, and fracture toughness — via nanoindentation and atomic force microscopy (AFM).</p>
+          <span class="area-link">Explore <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="area-card" href="research-chr.html">
+        <div class="area-media"><span class="watermark">CHR</span><h3>Materials Characterization</h3></div>
+        <div class="area-body">
+          <div class="area-tags"><span class="area-tag">XRD</span><span class="area-tag">Raman</span><span class="area-tag">FTIR</span></div>
+          <p class="area-desc">Advanced techniques for analysing structural, mechanical, and chemical properties — spectroscopy, electron microscopy (SEM, TEM), and thermal analysis.</p>
+          <span class="area-link">Explore <span class="arrow">→</span></span>
+        </div>
+      </a>
+      <a class="area-card" href="research-cfc.html">
+        <div class="area-media"><span class="watermark">CFC</span><h3>Composite Fabrication and Characterization</h3></div>
+        <div class="area-body">
+          <div class="area-tags"><span class="area-tag">Metal Matrix Composites</span><span class="area-tag">PVA Composite</span><span class="area-tag">Aluminum</span></div>
+          <p class="area-desc">Design and manufacturing of composite materials for structural and biomedical applications — mechanical testing and characterization.</p>
+          <span class="area-link">Explore <span class="arrow">→</span></span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Initiatives</div>
+      <h2 class="h">Research Projects</h2>
+      <p class="section-intro">Independent research initiatives spanning bone biomechanics, self-lubricating composites, biodegradable materials, and advanced machining.</p>
+    </div>
+    <div class="project-grid">
+      <div class="project-card">
+        <div class="project-head"><div class="project-title">Biomechanical Investigation of Extracorporeal Irradiation and Reimplantation Therapy in Malignant Bone Tumors</div></div>
+        <div class="project-meta"><span>📅 2012 – 2016</span></div>
+        <div class="project-desc">Investigate the effect of high-dose extracorporeal irradiation on the mechanical properties of resected human bone.</div>
+        <details class="project-details">
+          <summary>View Project Details</summary>
+          <div class="pd-body">
+            <strong>Objectives:</strong> Establish biomechanical benchmarks for the safety and efficacy of limb salvage surgery; characterize changes in bone hardness, modulus, and fracture toughness following irradiation, using nanoindentation and standard mechanical testing.
+          </div>
+        </details>
+      </div>
+      <div class="project-card">
+        <div class="project-head"><div class="project-title">Development of Self-Lubricating Aluminium Matrix Composites with MoS₂ and B₄C Reinforcements</div></div>
+        <div class="project-meta"><span>📅 2018 – 2023</span></div>
+        <div class="project-desc">Fabricate self-lubricating composites reinforced with MoS₂ and B₄C particles via stir casting.</div>
+        <details class="project-details">
+          <summary>View Project Details</summary>
+          <div class="pd-body">
+            <strong>Objectives:</strong> Characterize mechanical properties, tribological performance, and microstructural evolution. Optimize particle size and content for maximum self-lubrication and wear resistance.
+          </div>
+        </details>
+      </div>
+      <div class="project-card">
+        <div class="project-head"><div class="project-title">PVA-Based Biodegradable Composites for Vibration Isolation &amp; Sustainable Packaging in Agriculture</div></div>
+        <div class="project-meta"><span>📅 2018 – 2025</span></div>
+        <div class="project-desc">Develop PVA–fumaric acid cross-linked composites reinforced with graphite as a biodegradable alternative to conventional plastic.</div>
+        <details class="project-details">
+          <summary>View Project Details</summary>
+          <div class="pd-body">
+            <strong>Objectives:</strong> Multi-response optimization of composite characteristics — strength, flexibility, and biodegradability — using a gray-fuzzy logic-based hybrid approach, targeting vibration-isolation and agricultural packaging applications.
+          </div>
+        </details>
+      </div>
+      <div class="project-card">
+        <div class="project-head"><div class="project-title">Wire EDM Machining Optimization of Self-Lubricating AA2024–B₄C Composite</div></div>
+        <div class="project-meta"><span>📅 2022 – 2025</span></div>
+        <div class="project-desc">Experimental investigation, modeling, and optimization of wire-EDM process parameters for machining this self-lubricating composite.</div>
+        <details class="project-details">
+          <summary>View Project Details</summary>
+          <div class="pd-body">
+            <strong>Objectives:</strong> Balance surface finish, material removal rate, and dimensional accuracy when machining a hard, particle-reinforced composite without damaging its microstructure.
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Career</div>
+      <h2 class="h">Professional experience</h2>
+    </div>
+    <div class="exp-card">
+      <div class="exp-top">
+        <div class="exp-role">Assistant Professor</div>
+        <div class="exp-date">2016 — Present</div>
+      </div>
+      <div class="exp-org">Department of Mechanical Engineering, College of Technology · GBPUAT, Pantnagar</div>
+      <ul class="exp-list">
+        <li>Directs research on AA2024–B₄C metal matrix composites, focusing on interface engineering and self-lubricating properties for high-performance structural applications.</li>
+        <li>Supervised 2 Ph.D. and 9 M.Tech students in composite manufacturing, mechanical characterization, and finite element modeling.</li>
+        <li>Lead Investigator on projects involving biodegradable PVA-fumaric acid cross-linked composites and graphene-reinforced polymers.</li>
+        <li>Implements machine learning algorithms (Gray-Fuzzy logic) for multi-response optimization of wire EDM process parameters in advanced materials machining.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="administrative" class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Service</div>
+      <h2 class="h">Administrative experience</h2>
+      <p class="section-intro">Departmental and institutional responsibilities held since 2017, sequenced latest to earliest.</p>
+    </div>
+    <ul class="simple-list">
+      <li><div class="yr">2026–</div><div class="body-txt"><strong>Member, Science Group <span class="status-chip">Ongoing</span></strong>GBPUAT, Pantnagar — from May 2026.</div></li>
+      <li><div class="yr">2026–</div><div class="body-txt"><strong>Co-Incharge, Time Table <span class="status-chip">Ongoing</span></strong>College of Technology, GBPUAT, Pantnagar — January 2026 to present.</div></li>
+      <li><div class="yr">2025–</div><div class="body-txt"><strong>Member, Academic Council <span class="status-chip">Ongoing</span></strong>GBPUAT, Pantnagar — August 2025 onwards.</div></li>
+      <li><div class="yr">2022–26</div><div class="body-txt"><strong>Co-Staff Counselor</strong>Engineering and Technical Society of GBPUAT University — 2022 to 2026.</div></li>
+      <li><div class="yr">2022–</div><div class="body-txt"><strong>Member, College Disciplinary Committee <span class="status-chip">Ongoing</span></strong>College of Technology, GBPUAT — from 2022 onwards.</div></li>
+      <li><div class="yr">2021–</div><div class="body-txt"><strong>Departmental Faculty Secretary <span class="status-chip">Ongoing</span></strong>Department of Mechanical Engineering, GBPUAT — from August 2021.</div></li>
+      <li><div class="yr">2017–</div><div class="body-txt"><strong>Lab In-charge, Materials Science <span class="status-chip">Ongoing</span></strong>Department of Mechanical Engineering, GBPUAT — from March 2017.</div></li>
+      <li><div class="yr">—</div><div class="body-txt"><strong>Incharge, Seminar Room &amp; Smart Classes</strong>Department of Mechanical Engineering, GBPUAT.</div></li>
+      <li><div class="yr">2023–25</div><div class="body-txt"><strong>Reviewer, Innovative Ideas — INSPIRE MANAK Awards</strong>National Innovation Council — 2023, 2024 and 2025.</div></li>
+      <li><div class="yr">2022–23</div><div class="body-txt"><strong>Member, Internal Complaint Committee for Gender Sensitization</strong>College of Technology, GBPUAT — 2022 to 2023.</div></li>
+      <li><div class="yr">2022–23</div><div class="body-txt"><strong>Member, College Level Student Grievance Redressal Committee</strong>College of Technology, GBPUAT — 2022–23.</div></li>
+      <li><div class="yr">2021–22</div><div class="body-txt"><strong>Member, Women Help Desk</strong>College of Technology, GBPUAT — 2021 to 2022.</div></li>
+      <li><div class="yr">2019–22</div><div class="body-txt"><strong>Warden, Girls Hostel — Ambedkar Bhawan</strong>June 2019 to July 2022.</div></li>
+      <li><div class="yr">2018–22</div><div class="body-txt"><strong>Warden, Girls Hostel — Saraswati Bhawan</strong>August 2018 to July 2022.</div></li>
+      <li><div class="yr">2018–21</div><div class="body-txt"><strong>Departmental Time Table Incharge</strong>Department of Mechanical Engineering, GBPUAT — January 2018 to August 2021.</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="research-group">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Mentorship</div>
+      <h2 class="h">Research Group</h2>
+      <p class="section-intro">2 Ph.D. and 9 M.Tech students guided so far. <em>[Example entries below — replace with your own roster.]</em></p>
+    </div>
+
+    <div class="rg-stats">
+      <div class="rg-stat"><div class="icon">🎓</div><div class="num">2</div><div class="lbl">Ph.D. Scholars</div></div>
+      <div class="rg-stat"><div class="icon">💼</div><div class="num">9</div><div class="lbl">M.Tech Students</div></div>
+      <div class="rg-stat"><div class="icon">🏅</div><div class="num">1</div><div class="lbl">B.Tech Students</div></div>
+      <div class="rg-stat"><div class="icon">💬</div><div class="num">4</div><div class="lbl">Alumni</div></div>
+    </div>
+
+    <div class="rg-tabs">
+      <div class="rg-tablist" id="rgTabList">
+        <button class="rg-tab active" data-panel="rg-phd">Ph.D. Scholars</button>
+        <button class="rg-tab" data-panel="rg-mtech">M.Tech Students</button>
+        <button class="rg-tab" data-panel="rg-btech">B.Tech Students</button>
+        <button class="rg-tab" data-panel="rg-alumni">Alumni</button>
+      </div>
+    </div>
+
+    <div class="rg-panel active" id="rg-phd">
+      <div class="rg-grid">
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Since 2023</div>
+            <div class="rg-avatar">[SN]</div>
+            <div class="rg-name">[Student Name]</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">[Thesis title, e.g. Interface engineering in hybrid metal matrix composites]</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rg-panel" id="rg-mtech">
+      <div class="rg-grid">
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Since 2025</div>
+            <div class="rg-avatar">[SN]</div>
+            <div class="rg-name">[Student Name]</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">"[Thesis title, e.g. Tribological behaviour of AA2024–B₄C composites]"</div>
+          </div>
+        </div>
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Since 2025</div>
+            <div class="rg-avatar">[SN]</div>
+            <div class="rg-name">[Student Name]</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">"[Thesis title]"</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rg-panel" id="rg-btech">
+      <div class="rg-grid">
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Award, 2026</div>
+            <div class="rg-avatar">PT</div>
+            <div class="rg-name">Prerna Tiwari</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">"EaseCane — A Low-Cost Mechanical Tool for Efficient Sugarcane Detrashing." Won the Best Paper Award at ICIRTMP-2026, with co-author Ashrya Shukla, under Dr. Chauhan's guidance.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rg-panel" id="rg-alumni">
+      <div class="rg-grid">
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Ph.D. · 2026</div>
+            <div class="rg-avatar">SK</div>
+            <div class="rg-name">Dr. Saurabh Kafaltiya</div>
+            <div class="rg-position">Dr. Chauhan's first Ph.D. graduate</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">Metal matrix composites — nano-B₄C reinforcement, self-lubrication, and wire-EDM process optimization.</div>
+          </div>
+        </div>
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Class of 2023</div>
+            <div class="rg-avatar">[SN]</div>
+            <div class="rg-name">[Student Name]</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">"[Thesis title]"</div>
+          </div>
+        </div>
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Class of 2022</div>
+            <div class="rg-avatar">[SN]</div>
+            <div class="rg-name">[Student Name]</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">"[Thesis title]"</div>
+          </div>
+        </div>
+        <div class="rg-card">
+          <div class="rg-card-top">
+            <div class="rg-card-badge">Class of 2021</div>
+            <div class="rg-avatar">[SN]</div>
+            <div class="rg-name">[Student Name]</div>
+          </div>
+          <div class="rg-card-body">
+            <div class="rg-topic-label">Research Topic</div>
+            <div class="rg-topic">"[Thesis title]"</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications" class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Output</div>
+      <h2 class="h">Selected publications</h2>
+      <p class="section-intro">Recent highlights from 25+ peer-reviewed papers. See the full archive for search and filters.</p>
+    </div>
+    <div class="pub-list">
+      <div class="pub">
+        <div class="pub-idx">i.</div>
+        <div class="pub-text"><span class="authors">Pathak, A., Zindal, A., Chauhan, S.</span> et al. SiC and MoS₂-Reinforced Al–1 wt.% Mg Hybrid Metal Matrix Composites: Effect of Laser Surface Texturing and Graphite Infiltration on Mechanical and Tribological Performance. <span class="venue">Silicon</span>, 2026.</div>
+        <div class="pub-if">IF 3.3</div>
+      </div>
+      <div class="pub">
+        <div class="pub-idx">ii.</div>
+        <div class="pub-text"><span class="authors">Kafaltiya, S., Chauhan, S., Singh, V.K.</span> et al. Dry Sliding Wear Behavior of Functionally-Modified Nano-B₄C Particulate and T6-Tempered Aluminium Alloy-Based Composite. <span class="venue">JOM</span> 78, 1728–1745, 2026.</div>
+        <div class="pub-if">IF 2.3</div>
+      </div>
+      <div class="pub">
+        <div class="pub-idx">iii.</div>
+        <div class="pub-text"><span class="authors">Gaurav, A., Verma, V.K., Singh, S., Chauhan, S.</span> Advances in the AA2024–B₄C Metal Matrix Composites: Development, Characterization and Performance Analysis. <span class="venue">Engineering Research Express</span>, 2025.</div>
+        <div class="pub-if">IF 1.5</div>
+      </div>
+    </div>
+    <div class="hero-actions" style="margin-top:28px;">
+      <a class="btn primary" href="publications.html">View full publication archive →</a>
+      <a class="btn" href="https://scholar.google.com/citations?hl=en&oe=GB&authuser=1&user=GgR_LswAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+    </div>
+  </div>
+</section>
+
+<section id="events">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Outreach</div>
+      <h2 class="h">Events organised</h2>
+      <p class="section-intro">Workshops, conferences, and departmental events led or co-organised.</p>
+    </div>
+    <ul class="simple-list">
+      <li><div class="yr">2026</div><div class="body-txt"><strong>IMPACT-2026 International Conference <span class="status-chip">Organizing Secretary</span></strong>International conference organised at GBPUAT.</div></li>
+      <li><div class="yr">2026</div><div class="body-txt"><strong>Ag-Techathon 2026 <span class="status-chip">Organiser</span></strong>College of Technology, GBPUAT — a hackathon-style event bringing together innovative ideas in agricultural technology.</div></li>
+      <li><div class="yr">2022</div><div class="body-txt"><strong>[Faculty development programme] <span class="status-chip">Coordinator</span></strong>[One line on theme and duration.]</div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Contributions</div>
+      <h2 class="h">Patents &amp; professional service</h2>
+    </div>
+    <div class="two-col">
+      <div>
+        <div class="side-label">Patents</div>
+        <ul class="simple-list">
+          <li><div class="body-txt"><strong>Polymer Casting Die <span class="status-chip">Granted</span></strong>A tooling design for controlled polymer casting.</div></li>
+          <li><div class="body-txt"><strong>Alternative to Plastic — PVA-Based Biodegradable Composite <span class="status-chip">Published</span></strong>A biodegradable substitute for conventional plastics.</div></li>
+        </ul>
+      </div>
+      <div>
+        <div class="side-label">Professional service</div>
+        <ul class="simple-list">
+          <li><div class="body-txt"><strong>Journal Reviewer</strong>Reviewer for 20+ SCI-indexed journals</div></li>
+          <li><div class="body-txt"><strong>Research Topic Editor</strong>Frontiers in Materials</div></li>
+          <li><div class="body-txt"><strong>Awards Reviewer</strong>INSPIRE MANAK</div></li>
+          <li><div class="body-txt"><strong>Mentor</strong>National Mission on Mentoring (NMM), Ministry of Education</div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="memberships">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Affiliations</div>
+      <h2 class="h">Professional memberships</h2>
+    </div>
+    <div class="member-grid">
+      <div class="member-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AG8ngQVMvGsPOxASbmSlA3_7NaTySZd6Eggh4j0SebVnk-H-ecvBjlGmO2QILDg-002fqDzyQPWy9mAYSWcxv_iDrZmbGu9SvJ0NCKmZHWF1B9NCrmXpp17iRDqeXHCYX4KQ5P7fD13ywNHvo6vE86Q73Qk5awq4eUtau82jb2BVXNcnPugTIaiela5jtMjZ=w1280" alt="Institution of Engineers (India) logo" loading="lazy">
+        <div class="member-name">Institution of Engineers (India)</div>
+        <div class="member-id">Member ID M-1687438</div>
+      </div>
+      <div class="member-card">
+        <img src="https://lh3.googleusercontent.com/sitesv/AG8ngQWiy94sjGT2IjpAKZJsYWg91iTZp13OtaH1yzTMREACyNlIS7929KdI6XuMkfKfZzanFDDkjXbRM2g2006S94uIczy8e5_mb8rp0aAO_w2hTNQLWyrwGCe7H04tB7Wekmhr5gHOkuXPTV-OL_DYmDM36SI9Fdkxcjk9nAzW0wJsDrHbDyzAyrGKNCUgpGCO6rPFymSFzEewUilOBkwwqDLhSh9uypKWMs9LOBYlRw4=w1280" alt="Materials Research Society of India logo" loading="lazy">
+        <div class="member-name">Materials Research Society of India</div>
+        <div class="member-id">Life Member LMB3225</div>
+      </div>
+      <div class="member-card"><div class="member-mark">ISTE</div><div class="member-name">Indian Society for Technical Education</div><div class="member-id">Member</div></div>
+      <div class="member-card"><div class="member-mark">VIBHA</div><div class="member-name">Vijnana Bharati (VIBHA)</div><div class="member-id">Member</div></div>
+      <div class="member-card"><div class="member-mark">INAE</div><div class="member-name">Indian National Academy of Engineering</div><div class="member-id">Senior Member</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="awards" class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Recognition</div>
+      <h2 class="h">Major awards &amp; honors</h2>
+    </div>
+    <div class="awards-layout">
+      <ul class="simple-list">
+        <li><div class="yr">2025</div><div class="body-txt"><strong>Wiley Top Cited Article <span class="status-chip">International</span></strong>Recognized among Wiley's most-cited articles.</div></li>
+        <li><div class="yr">2020</div><div class="body-txt"><strong>BRICS Young Scientist — India Representative <span class="status-chip">National</span></strong>Selected to represent India at the BRICS Young Scientist Forum.</div></li>
+        <li><div class="yr">2019</div><div class="body-txt"><strong>Distinction in Doctoral Research</strong>Awarded for research excellence at IIT Delhi.</div></li>
+        <li><div class="yr">2017</div><div class="body-txt"><strong>DST-ITS SERB Travel Grant</strong>Travel fellowship funding research engagement in Taiwan.</div></li>
+        <li><div class="yr">2017</div><div class="body-txt"><strong>Best Paper Award — AETSD-2017</strong>Institution of Engineers (India).</div></li>
+        <li><div class="yr">2015</div><div class="body-txt"><strong>GYTI Award — Technical Edge <span class="status-chip">National</span></strong>Appreciation recognition, received at Rashtrapati Bhavan.</div></li>
+        <li><div class="yr">2015</div><div class="body-txt"><strong>Appreciation Certificate — Open House, IIT Delhi</strong>Recognition for volunteer contribution.</div></li>
+      </ul>
+      <figure class="award-photo">
+        <img src="https://lh3.googleusercontent.com/sitesv/AG8ngQUtXlInkLnSWlO1fmue4azAuqzfLylIedNA2QZRGU_KmyjwQ_VQsxsgj1lFwgCL35O3Cs_gdF20D5uMPmt2iDXg7YRTItkXNOCXGZ5AfvUCkbYUwee-RSuwI111BlqBTDv3mtiaypF_0LIcC-ixTj3xq07dJvGHpcyjD0yc3O_u3OwaHgJRIyRHR0bVN8lZN31h1r1hhflXm-7b6oNV0piHl6oCIOTiW6zXgBFC_j4=w1280" alt="Dr. Sakshi Chauhan receiving the GYTI Award at Rashtrapati Bhavan, 2015" loading="lazy">
+        <figcaption>GYTI Award ceremony, Rashtrapati Bhavan — 2015</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Credentials</div>
+      <h2 class="h">Education</h2>
+    </div>
+    <div>
+      <div class="edu-item"><div class="edu-year">2019</div><div><div class="edu-degree">Ph.D., Materials Science &amp; Mechanics</div><div class="edu-inst">Indian Institute of Technology (IIT) Delhi</div><div class="edu-note">Distinction in Doctoral Research</div></div></div>
+      <div class="edu-item"><div class="edu-year">2013</div><div><div class="edu-degree">M.Tech., Design &amp; Production Engineering</div><div class="edu-inst">GBPUAT, Pantnagar</div></div></div>
+      <div class="edu-item"><div class="edu-year">2011</div><div><div class="edu-degree">B.Tech., Mechanical Engineering</div><div class="edu-inst">GBPEC Pauri</div></div></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Let's collaborate.</h4>
+        <p>Open to international collaborations in additive manufacturing, advanced characterization, interface engineering, and sustainable, AI-driven materials design.</p>
+      </div>
+      <div>
+        <div class="flabel">Contact</div>
+        <ul>
+          <li><a href="mailto:sakshichauhan9may@gmail.com">sakshichauhan9may@gmail.com</a></li>
+          <li><a href="#">Dept. of Mechanical Engineering, College of Technology</a></li>
+          <li><a href="#">GBPUAT, Pantnagar-263145, Uttarakhand, India</a></li>
+          <li><a href="https://orcid.org/0000-0003-2155-8751" target="_blank" rel="noopener">ORCID: 0000-0003-2155-8751</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="flabel">Profiles</div>
+        <ul>
+          <li><a href="https://scholar.google.com/citations?hl=en&oe=GB&authuser=1&user=GgR_LswAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+          <li><a href="https://www.webofscience.com/wos/author/record/D-7200-2019" target="_blank" rel="noopener">Web of Science</a></li>
+          <li><a href="https://www.linkedin.com/in/sakshi-chauhan-hope" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <div>© 2026 Dr. Sakshi Chauhan — Assistant Professor, GBPUAT</div>
+      <div>Materials Science &amp; Composite Mechanics</div>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+/* ---------- Theme toggle (in-memory, no persistence) ---------- */
+(function(){
+  var toggle = document.getElementById('themeToggle');
+  toggle.addEventListener('click', function(){
+    var html = document.documentElement;
+    html.setAttribute('data-theme', html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+  });
+})();
+
+/* ---------- Scroll progress bar ---------- */
+(function(){
+  var bar = document.getElementById('progressBar');
+  window.addEventListener('scroll', function(){
+    var h = document.documentElement;
+    var pct = (h.scrollTop) / (h.scrollHeight - h.clientHeight) * 100;
+    bar.style.width = pct + '%';
+  });
+})();
+
+/* ---------- Back to top ---------- */
+(function(){
+  var btn = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    btn.classList.toggle('show', window.scrollY > 500);
+  });
+  btn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  });
+})();
+
+/* ---------- Sticky nav active-link highlight ---------- */
+(function(){
+  var links = document.querySelectorAll('#navLinks a[data-sec]');
+  var sections = Array.from(links).map(function(l){ return document.getElementById(l.dataset.sec); }).filter(Boolean);
+  if(!sections.length) return;
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        links.forEach(function(l){ l.classList.toggle('active', l.dataset.sec === entry.target.id); });
+      }
+    });
+  }, {rootMargin:'-40% 0px -55% 0px'});
+  sections.forEach(function(s){ obs.observe(s); });
+})();
+
+/* ---------- Animated counters ---------- */
+(function(){
+  var nums = document.querySelectorAll('.stat .num');
+  var done = false;
+  var obs = new IntersectionObserver(function(entries){
+    if(done) return;
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        done = true;
+        nums.forEach(function(el){
+          var target = parseInt(el.dataset.count, 10);
+          var suffix = el.dataset.suffix || '';
+          var start = 0;
+          var duration = 1100;
+          var startTime = null;
+          function step(ts){
+            if(!startTime) startTime = ts;
+            var progress = Math.min((ts - startTime) / duration, 1);
+            var eased = 1 - Math.pow(1 - progress, 3);
+            el.textContent = Math.round(eased * target) + suffix;
+            if(progress < 1) requestAnimationFrame(step);
+          }
+          if(window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+            el.textContent = target + suffix;
+          } else {
+            requestAnimationFrame(step);
+          }
+        });
+        obs.disconnect();
+      }
+    });
+  }, {threshold:0.4});
+  obs.observe(document.querySelector('.stats-band'));
+})();
+
+/* ---------- Rotating hero keyword ---------- */
+(function(){
+  var words = ['interface', 'composite', 'alloy', 'microstructure', 'bond'];
+  var el = document.getElementById('rotator');
+  var i = 0;
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  setInterval(function(){
+    i = (i + 1) % words.length;
+    el.style.opacity = 0;
+    setTimeout(function(){
+      el.textContent = words[i];
+      el.style.opacity = 1;
+    }, 260);
+  }, 2400);
+  el.style.transition = 'opacity .26s ease';
+})();
+
+/* ---------- Crystal lattice hero background ---------- */
+(function(){
+  var svg = document.getElementById('lattice');
+  var ns = 'http://www.w3.org/2000/svg';
+  var W = 1200, H = 560;
+  svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+  svg.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+
+  var cell = 74; // hex-ish grid spacing (simplified FCC-like 2D projection)
+  var rows = Math.ceil(H / (cell * 0.87)) + 2;
+  var cols = Math.ceil(W / cell) + 2;
+  var pts = [];
+  for(var r = -1; r < rows; r++){
+    for(var c = -1; c < cols; c++){
+      var offset = (r % 2 === 0) ? 0 : cell / 2;
+      pts.push({x: c * cell + offset, y: r * cell * 0.87, r: r, c: c});
+    }
+  }
+
+  var lineGroup = document.createElementNS(ns, 'g');
+  lineGroup.setAttribute('stroke', 'currentColor');
+  lineGroup.setAttribute('stroke-width', '1');
+  lineGroup.style.color = 'var(--blue)';
+  lineGroup.setAttribute('opacity', '0.14');
+
+  function dist(a,b){ return Math.hypot(a.x-b.x, a.y-b.y); }
+  for(var i=0;i<pts.length;i++){
+    for(var j=i+1;j<pts.length;j++){
+      if(dist(pts[i],pts[j]) < cell * 1.05){
+        var l = document.createElementNS(ns,'line');
+        l.setAttribute('x1',pts[i].x); l.setAttribute('y1',pts[i].y);
+        l.setAttribute('x2',pts[j].x); l.setAttribute('y2',pts[j].y);
+        lineGroup.appendChild(l);
+      }
+    }
+  }
+  svg.appendChild(lineGroup);
+
+  var nodeGroup = document.createElementNS(ns,'g');
+  pts.forEach(function(p, idx){
+    if(Math.random() > 0.72){
+      var c = document.createElementNS(ns,'circle');
+      c.setAttribute('cx', p.x); c.setAttribute('cy', p.y);
+      c.setAttribute('r', Math.random() > 0.5 ? 3.4 : 2.2);
+      c.setAttribute('fill', Math.random() > 0.4 ? 'var(--gold)' : 'var(--blue)');
+      c.setAttribute('opacity', (0.35 + Math.random()*0.4).toFixed(2));
+      nodeGroup.appendChild(c);
+    }
+  });
+  svg.appendChild(nodeGroup);
+})();
+
+/* ---------- Research Group tabs ---------- */
+(function(){
+  var tabs = document.querySelectorAll('#rgTabList .rg-tab');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); });
+      document.querySelectorAll('.rg-panel').forEach(function(p){ p.classList.remove('active'); });
+      tab.classList.add('active');
+      document.getElementById(tab.dataset.panel).classList.add('active');
+    });
+  });
+})();
+</script>
+
+</body>
+</html>
